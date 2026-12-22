@@ -3,34 +3,243 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kebijakan Privasi - NugasYuk!</title>
+  <title>Kebijakan Privasi — NugasYuk!</title>
   <style>
-    body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { color: #1a73e8; }
-    h2 { margin-top: 24px; font-size: 1.15rem; }
+    :root {
+      --primary: #4f46e5;
+      --primary-light: #eef2ff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding-bottom: 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #4f46e5 0%, #2563eb 100%);
+      color: #ffffff;
+      padding: 56px 20px 84px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.95rem;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: -48px auto 0;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .highlight {
+      background: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+      color: #312e81;
+    }
+
+    .section {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .section h2 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .section p {
+      color: #475569;
+      font-size: 0.96rem;
+      padding-left: 40px;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 12px;
+      margin-left: 40px;
+      padding: 10px 18px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      background: #4338ca;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 40px 16px 72px;
+      }
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+      .card {
+        padding: 24px 20px;
+      }
+      .section p,
+      .contact-btn {
+        padding-left: 0;
+        margin-left: 0;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>Kebijakan Privasi — NugasYuk!</h1>
-  <p><strong>Terakhir diperbarui:</strong> 22 Desember 2026</p>
-  <p>NugasYuk! adalah aplikasi produktivitas mahasiswa berbasis <em>offline-first</em> yang dikembangkan oleh [Nama Tim / Naufal dkk.].</p>
 
-  <h2>1. Pengumpulan dan Penggunaan Data</h2>
-  <p>NugasYuk! tidak mengumpulkan, menyimpan, atau mengirimkan data pribadi pengguna ke server eksternal maupun pihak ketiga mana pun. Seluruh data yang Anda masukkan ke dalam aplikasi (seperti daftar tugas, jadwal, dan catatan) disimpan sepenuhnya secara lokal di perangkat Anda.</p>
+  <header class="hero">
+    <div class="badge">DOKUMEN RESMI</div>
+    <h1>Kebijakan Privasi</h1>
+    <p>Aplikasi produktivitas mahasiswa <strong>NugasYuk!</strong> • Terakhir diperbarui 22 Desember 2026</p>
+  </header>
 
-  <h2>2. Izin Perangkat</h2>
-  <p>Aplikasi hanya menggunakan izin dasar perangkat yang diperlukan untuk menjalankan fungsi lokal (seperti penyimpanan lokal dan notifikasi pengingat tugas). Kami tidak melacak lokasi maupun mengakses data pribadi lainnya di luar aplikasi.</p>
+  <main class="container">
+    <div class="card">
+      <div class="highlight">
+        <strong>Ringkasan Singkat:</strong> NugasYuk! adalah aplikasi <em>offline-first</em>. Semua tugas, jadwal, dan catatan kamu disimpan langsung di HP masing-masing—tidak dikirim ke server mana pun.
+      </div>
 
-  <h2>3. Berbagi Data dengan Pihak Ketiga</h2>
-  <p>Karena seluruh data tersimpan secara lokal di perangkat Anda, kami tidak membagikan, menjual, atau menyewakan data pengguna kepada pihak ketiga mana pun.</p>
+      <section class="section">
+        <div class="section-title">
+          <span class="num">1</span>
+          <h2>Pengumpulan dan Penggunaan Data</h2>
+        </div>
+        <p>NugasYuk! yang dikembangkan oleh <strong>Kelompok 3</strong> tidak mengumpulkan, menyimpan, atau mengirimkan data pribadi pengguna ke server eksternal maupun pihak ketiga mana pun. Seluruh data yang Anda masukkan disimpan sepenuhnya secara lokal di perangkat Anda.</p>
+      </section>
 
-  <h2>4. Penghapusan Data</h2>
-  <p>Anda memiliki kendali penuh atas data Anda. Anda dapat menghapus seluruh data kapan saja dengan menghapus data aplikasi melalui pengaturan perangkat atau mencopot pemasangan (uninstall) aplikasi NugasYuk!.</p>
+      <section class="section">
+        <div class="section-title">
+          <span class="num">2</span>
+          <h2>Izin Perangkat</h2>
+        </div>
+        <p>Aplikasi hanya menggunakan izin dasar perangkat yang diperlukan untuk menjalankan fungsi lokal, seperti penyimpanan lokal dan notifikasi pengingat tugas. Kami tidak melacak lokasi maupun mengakses data pribadi lainnya di luar aplikasi.</p>
+      </section>
 
-  <h2>5. Perubahan Kebijakan Privasi</h2>
-  <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Setiap perubahan akan diperbarui pada halaman ini.</p>
+      <section class="section">
+        <div class="section-title">
+          <span class="num">3</span>
+          <h2>Berbagi Data dengan Pihak Ketiga</h2>
+        </div>
+        <p>Karena seluruh data tersimpan secara lokal di perangkat Anda, kami tidak membagikan, menjual, atau menyewakan data pengguna kepada pihak ketiga mana pun.</p>
+      </section>
 
-  <h2>6. Kontak</h2>
-  <p>Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi kami melalui email: <a href="mailto:[email-tim-kalian@gmail.com]">[email-tim-kalian@gmail.com]</a>.</p>
+      <section class="section">
+        <div class="section-title">
+          <span class="num">4</span>
+          <h2>Penghapusan Data</h2>
+        </div>
+        <p>Anda memiliki kendali penuh atas data Anda. Anda dapat menghapus seluruh data kapan saja dengan menghapus data aplikasi melalui pengaturan perangkat atau mencopot pemasangan (<em>uninstall</em>) aplikasi NugasYuk!.</p>
+      </section>
+
+      <section class="section">
+        <div class="section-title">
+          <span class="num">5</span>
+          <h2>Perubahan Kebijakan Privasi</h2>
+        </div>
+        <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu jika ada pembaruan fitur. Setiap perubahan akan langsung diperbarui pada halaman ini.</p>
+      </section>
+
+      <section class="section">
+        <div class="section-title">
+          <span class="num">6</span>
+          <h2>Hubungi Kami</h2>
+        </div>
+        <p>Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi tim pengembang melalui tombol email di bawah.</p>
+        <a class="contact-btn" href="mailto:[email-tim-kalian@gmail.com]">Kirim Email ke Tim</a>
+      </section>
+    </div>
+
+    <footer>
+      © 2026 NugasYuk! • Dibuat oleh [Nama Tim / Naufal dkk.]
+    </footer>
+  </main>
+
 </body>
 </html>
